@@ -844,6 +844,8 @@ What we care about is **the quality of the work**:
 - **Someone behind it.** A person, studio, collective or consistent pseudonym. Memes can be anonymous.
 - **A portfolio you can see.** The link goes to a portfolio, site or page that shows or plays the
   actual work.
+- **Clearly about Bitcoin.** The work, or the creator's page, shows Bitcoin as its subject or ethos
+  (sound money, self-sovereignty, decentralization). A Bitcoiner's unrelated work does not count.
 
 Not a fit: financial products, exchange marketing, PFP and other speculative collectible drops, and
 meme coins. **AI-majority art is on hold for now.** AI as one part of hands-on work, or AI used as

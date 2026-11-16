@@ -57,7 +57,7 @@ body:
     id: why
     attributes:
       label: Why does it fit this list?
-      description: Explain the creative work's connection to Bitcoin and what makes it worth including. Keep it factual.
+      description: Explain how the work, or the creator's page, is clearly about Bitcoin (its subject or ethos) and what makes it worth including. Keep it factual.
       placeholder: A short, specific explanation.
     validations:
       required: true

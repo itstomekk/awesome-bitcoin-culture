@@ -5,8 +5,8 @@ Thanks for helping grow this list. A few ground rules before opening a PR or iss
 ## What belongs here
 
 See [What belongs here](README.md#-what-belongs-here) in the README. Short version: good creative
-work about Bitcoin, by someone you can name (memes excepted), with a portfolio, site or page that
-shows the work.
+work that is clearly about Bitcoin (its subject or ethos), by someone you can name (memes
+excepted), with a portfolio, site or page that shows the work.
 
 ## How to submit an entry
 
@@ -23,6 +23,7 @@ Prefer a guided submission? [Use the suggestion form on the gallery](https://awe
 ## What gets rejected
 
 - Financial products, exchange marketing, speculative collectible drops, meme coins.
+- Work with no clear link to Bitcoin, such as a Bitcoiner's unrelated art.
 - Dead links or abandoned stubs.
 - AI-majority art, on hold for now. AI as one part of hands-on work, or AI used as an art form
   (such as a film made by directing many AI tools), is welcome when it shows real craft and the
