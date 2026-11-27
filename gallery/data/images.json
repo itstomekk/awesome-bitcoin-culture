@@ -1,4 +1,12 @@
 {
+ "archjourney": {
+  "img": "img/archjourney.webp",
+  "color": "#a0a19c",
+  "w": 720,
+  "h": 899,
+  "manual": true,
+  "src": "https://github.com/user-attachments/assets/fd97123a-31f4-4cac-b04b-977a3c0bab5f"
+ },
  "2140art": {
   "img": "img/2140art.webp",
   "color": "#6c777a",

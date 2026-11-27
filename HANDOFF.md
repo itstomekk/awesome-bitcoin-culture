@@ -1,6 +1,15 @@
 # HANDOFF — awesome-bitcoin-culture
 
-**Last updated:** 2026-10-29.
+**Last updated:** 2026-11-26.
+
+## Update 2026-11-26 (archjourney, issue #6)
+
+- Tomek approved listing archjourney and publishing the change. Added under Illustration & Digital Art, using the artist's public nostr.build portfolio and Nostr identity from issue #6.
+- Main picture: the framed Nostr poster submitted in the issue. Works: the fiat/Bitcoin diptych and Bitcoin rabbit-hole piece. Omitted the duplicate poster and off-topic Bitchat promotional image. All pictures are stored locally in `gallery/shared/`; source URLs remain in the data files.
+- Removed archjourney from the waiting-room table. HACKZERO and Moozi remain parked, with their existing assets preserved.
+- Build checks: `build.py --no-fetch`, `check_parity.py`, `assemble.py`, and `og_cards.py archjourney` (restore the two parked cards afterwards). Gallery parity is 308 entries in 8 rooms.
+- `lum_works.py` now writes explicit LF newlines, avoiding Windows text-mode doubling of CRLF in its generated JavaScript.
+- The live checkout had unrelated work, so this change was prepared in an isolated worktree from `origin/master`. No nsite publication is included.
 
 ## Update 2026-11-01 (white paper round 2: own graphic + visible link)
 

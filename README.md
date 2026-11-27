@@ -165,6 +165,8 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
 
 - [Anik Malcolm](https://anikmalcolm.com/) - Conceptual multimedia art with highly detailed,
   meticulous compositions; focuses on freedom, resistance, and transformation.
+- [archjourney](https://nostr.build/creators/creator/?user=675) - Illustration, sketches,
+  photography, CAD and AI-assisted images inspired by Bitcoin and Nostr.
 - [Beth Alta Fletcher](https://www.instagram.com/beth_alta_fletcher) - Alaska-based Rolfer and digital
   artist; hand-built, pixel-by-pixel compositions such as "Along the Watchtower".
 - [Bitcoin Cartoons](https://www.bitcoincartoons.io/) - Whimsical illustration and cartooning for

@@ -43,7 +43,7 @@ def main():
         data["i:" + f.name] = measure(f); added += 1
     keep = {k: v for k, v in data.items() if not re.fullmatch(r"i:.+-\d+\.webp", k) or (ROOT / "shared/works" / k[2:]).exists()
             or (ROOT / "shared/img" / k[2:]).exists()}  # drop works that were removed
-    LUM.write_text(head + "window.R3_LUM=" + json.dumps(keep, separators=(",", ":")) + ";\r\n", encoding="utf-8")
+    LUM.write_text(head + "window.R3_LUM=" + json.dumps(keep, separators=(",", ":")) + ";\n", encoding="utf-8", newline="")
     print(f"lum.js: {added} works added, {len(data) - len(keep)} stale works dropped, {len(keep)} keys")
 
 
