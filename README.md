@@ -468,6 +468,7 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
 
 - [$BLEEP](https://9fold.co/worlds/bleep) - Biweekly retro sci-fi animated series by Fzero, following
   an alien decoding humanity through Bitcoin, one transmission at a time.
+- [BTCX Files](https://www.youtube.com/@siebfothers) - Sieb Fothers' AI-generated video series, blending mythology and science fiction in a recovered-files format. Its BTCX mining backstory is part of the project; a Bitcoin connection is unverified.
 - [Bitcoin & Friends](https://btcandfriends.com/) - Animated Bitcoin cartoon series blending
   character-driven storytelling and comedy; episodes are available on YouTube.
 - [Bitcoin Castle](https://bitcoinfilmfest.com/26/press/bff26-bitcoin-castle.html) - German dark

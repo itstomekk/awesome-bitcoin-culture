@@ -1980,6 +1980,17 @@
   "host": "9fold.co"
  },
  {
+  "id": "btcx-files",
+  "name": "BTCX Files",
+  "url": "https://www.youtube.com/@siebfothers",
+  "desc": "Sieb Fothers' AI-generated video series, blending mythology and science fiction in a recovered-files format. Its BTCX mining backstory is part of the project; a Bitcoin connection is unverified.",
+  "room": "Film & Documentary",
+  "roomLabel": "Film & Documentary",
+  "roomIcon": "🎬",
+  "sub": "Fiction",
+  "host": "youtube.com"
+ },
+ {
   "id": "bitcoin-friends",
   "name": "Bitcoin & Friends",
   "url": "https://btcandfriends.com/",

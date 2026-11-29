@@ -2375,5 +2375,12 @@
   "w": 720,
   "h": 378,
   "src": "https://openmarkets.pub/og/open-markets.jpg"
+ },
+ "btcx-files": {
+  "img": "img/btcx-files.webp",
+  "color": "#747474",
+  "w": 480,
+  "h": 360,
+  "src": "https://i.ytimg.com/vi/boVAkGuvOSU/hqdefault.jpg"
  }
 }
