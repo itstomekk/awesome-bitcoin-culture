@@ -110,6 +110,17 @@
   "host": "x.com"
  },
  {
+  "id": "bartosz-lewicki",
+  "name": "Bartosz Lewicki",
+  "url": "https://www.thegreatprint.net/",
+  "desc": "Basel artist behind The Great Print: 200-hour ballpoint pen Bitcoin drawings, and a hidden-key riddle in his art.",
+  "room": "Visual Art",
+  "roomLabel": "Visual Art",
+  "roomIcon": "🎨",
+  "sub": "Painters",
+  "host": "thegreatprint.net"
+ },
+ {
   "id": "bitcoin-apex",
   "name": "Bitcoin Apex",
   "url": "https://bitcoinapexart.com",

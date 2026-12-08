@@ -90,6 +90,8 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   craft; also runs Timechain Art Magazine.
 - [B](https://x.com/cryptbdango) - Airbrush-based physical art; featured in BTC Prague's
   Bitcoin-only gallery.
+- [Bartosz Lewicki](https://www.thegreatprint.net/) - Basel artist behind The Great Print: 200-hour ballpoint
+  pen Bitcoin drawings, and a hidden-key riddle in his art.
 - [Bitcoin Apex](https://bitcoinapexart.com) - Pencil, Dürer-esque portraiture.
 - [Blu3baer](https://timechainartmagazine.com/artist/blu3baer/) - Acrylic paintings and limited
   prints reworking figures from films, games, myths, and Bitcoin memes.

@@ -2382,5 +2382,12 @@
   "w": 480,
   "h": 360,
   "src": "https://i.ytimg.com/vi/boVAkGuvOSU/hqdefault.jpg"
+ },
+ "bartosz-lewicki": {
+  "img": "img/bartosz-lewicki.webp",
+  "color": "#a1a1a1",
+  "w": 720,
+  "h": 1080,
+  "src": "https://static.wixstatic.com/media/30ce44_ba6fb88a4a014433a04048babd2a8f50~mv2.jpg/v1/fill/w_2500,h_3750,al_c/30ce44_ba6fb88a4a014433a04048babd2a8f50~mv2.jpg"
  }
 }
