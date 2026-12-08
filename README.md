@@ -80,7 +80,7 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
 
 - [A13MW](https://www.a13mw.com/) - Painting, printmaking, and hand-drawn animation, anchored by
   "Buzzbee, the African Bitcoin Queen".
-- [Alex Schaefer](https://www.saatchiart.com/paintwithalex) - Oil painting, expressionism; famous
+- [Alex Schaefer](https://paintwithalex.com/) - Oil painting, expressionism; famous
   for the 2011 "banks on fire" series.
 - [Amy DiGi](https://www.amydigi.com/bitcoin) - Oil paintings with symbolic Bitcoin imagery, such as
   "Genesis Slice" and "Bullish"; also hand-printed giclee prints.
@@ -93,8 +93,10 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
 - [Bartosz Lewicki](https://www.thegreatprint.net/) - Basel artist behind The Great Print: 200-hour ballpoint
   pen Bitcoin drawings, and a hidden-key riddle in his art.
 - [Bitcoin Apex](https://bitcoinapexart.com) - Pencil, Dürer-esque portraiture.
-- [Blu3baer](https://timechainartmagazine.com/artist/blu3baer/) - Acrylic paintings and limited
+- [Blu3baer](https://www.blu3baer.art/works) - Acrylic paintings and limited
   prints reworking figures from films, games, myths, and Bitcoin memes.
+- [CA Danner](http://www.cadanner.com/) - Original mixed-media paintings on linen, including the
+  "Satoshi White Paper" collage series; auctioned via Bitcoin for the Arts. ([X/Twitter](https://twitter.com/cityalley21))
 - [Cyber / Street Cyber](https://x.com/streetcyber_art) - Stencil art and paste-ups; "Born Debt-Free"
   series.
 - [Flo Montoya](https://scarce.city/creators/flo-montoya) - Poster and wheatpaste, protest-art
@@ -129,12 +131,14 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   *The Magician* print for Bitcoin Magazine's 256-for-256 series.
 - [Moon](https://moongoon.art/) - Painted maze compositions on mixed-media paper that tie making to
   proof of work.
-- [mx12art](https://mx12.art/) - Painting and hand-painted wearable art linking proof of work to
+- [mx12Art](https://mx12.art/) - Painting and hand-painted wearable art linking proof of work to
   rebuilding identity after memory loss.
 - [NAPLES](https://mnaples.com/) - Oil painter bringing contemporary realism and still life to
   Bitcoin culture.
 - [Pascal Boyart (PBOY)](https://en.pboy-art.com/) - Paris muralist: monumental figurative murals,
   paintings, and prints with Bitcoin imagery.
+- [Pepelangelo](https://pepelangelo.com/) - Oil paintings recasting Pepe the Frog through classical
+  art and portraiture, plus hand-finished canvas prints.
 - [Petek](https://www.petek.co.uk/) - Acrylic paintings and hand-modified prints with gold leaf,
   meteorite, Moon dust, and banknotes; painted "Genesis" for PlanB.
 - [Proof of Paint](https://proofofpaint.art/) - Oil painting, illustration, and limited prints
@@ -156,8 +160,9 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   "Honeybadger and Cub with Genesis Block", "Warszawska Syrenka", and El Zonte sunrises.
 - [Tommy Marcheschi](https://www.tommy.studio/) - Oil, acrylic, aerosol, and mixed media; describes
   his politically charged work as "pre-emptive propaganda."
-- [Trevor Jones](https://www.trevorjonesart.com/) - Oil paintings, prints, and bronze sculpture;
-  "The Architect - Satoshi Nakamoto" was his first work sold for Bitcoin.
+- [Trevor Jones](https://www.trevorjonesart.com/) - "The Architect - Satoshi Nakamoto" was his first
+  artwork sold for Bitcoin, in 2018; the Canadian artist works across painting, sculpture, animation,
+  augmented reality, and immersive exhibitions.
 - [Valentina Picozzi](https://www.valentinapicozzi.com/) - Italian Bitcoin activist artist; pop-aesthetic
   paintings and street work on Bitcoin, economics and cypherpunk themes. Curates Satoshi Gallery.
 - [X3N0533D](https://x.com/X3N0533D) - Watercolor and ink on paper; cyberpunk imagery on
@@ -178,8 +183,6 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   ([Nostr](https://primal.net/p/npub1k6rrkx80gkhxe9ycd5rpcjsaynf7034wvauffn928tqg5z0p2ekqhjx6lp))
 - [BitPopArt](https://bitpopart.com/) - Dutch pop artist making Bitcoin and Nostr art as prints,
   GIFs, wallpapers, memes, and merch; Lightning-funded and free to share.
-- [CA Danner](http://www.cadanner.com/) - Digital/print series, "Satoshi White Paper Series".
-  Auctioned via Bitcoin for the Arts. ([X/Twitter](https://twitter.com/cityalley21))
 - [Coldie](https://coldie3d.com/) - Stereoscopic/magnetic portraits, "Filthy Fiat" series.
 - [Dustin D. Trammell](https://www.dustintrammell.com/art) - Bitcoin artist and founding member of
   the Bitcoin Artist Guild; his portfolio spans varied subjects and media. ([Timechain Art
@@ -204,8 +207,6 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   books and zines.
 - [NoGood](https://nogood.studio/) - Amsterdam illustrator making limited prints and posters
   inspired by retro tech and the open web.
-- [Pepelangelo](https://pepelangelo.com/) - Oil paintings recasting Pepe the Frog through classical
-  art and portraiture, plus hand-finished canvas prints.
 - [Pepenardo (Nardo)](https://scarce.city/creators/pepenardo) - Oil painting, classical technique
   meets meme culture.
 - [Psyfer](https://timechainartmagazine.com/artist/psyfer/) - Multidisciplinary, digital-numismatics-focused
@@ -245,8 +246,8 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   Artwork" series uses sacred geometry and the Golden Ratio.
 - [Kanuto](https://kanuto.io/) - Physical-only works in wood and acrylic that turn Bitcoin
   transactions into handcrafted forms.
-- [Kialara](https://kialara.com/) - Collectible Bitcoin art objects in stainless steel, silver, and
-  meteorite that double as secure storage; founded 2014.
+- [Kialara](https://kialara.com/) - Artist Maxfield Mellenbruch's practice since 2014: sculptural objects
+  that double as Bitcoin storage, such as the gem-set "Rare", sold for 5.1 BTC.
 - [MadMunky](https://madmunky2140.carrd.co/) - Wood, resin, and mixed-media sculpture with sound and
   video; "Manifesto 2140" series.
 - [Puzzle](https://puzzlingpuzzle.art/) - Layered laser-cut wood sculpture with embedded LED
@@ -282,7 +283,7 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   via Bitcoin for the Arts. ([Instagram](https://www.instagram.com/lady_redhorns),
   [X/Twitter](https://x.com/LRedhorns))
 - [Madex](https://madex.art) - Mixed media; creative director of Bull Bitcoin.
-- [Marcus Connor](https://timechainartmagazine.com/artist/marcus-connor/) - Wood, installations, and
+- [Marcus Connor](https://bitcoincoaster.com/) - Wood, installations, and
   music; drew the "Bitcoin Roller Coaster Guy" meme.
 - [Missatoshi_girl](https://missatoshigirl.pvh-labs.com/) - Street-art mixed media from recycled
   materials; graffiti language about privacy and freedom.
@@ -304,7 +305,7 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   monetary sovereignty ("Libertas Ex Arte").
 - [Shamshad](https://x.com/0711_BTC) - Handwritten images built entirely from readable text,
   including a Bitcoin Whitepaper edition; editions produced by his son Schatoshi.
-- [Tructor 21](https://tructor.co/) - Murals, wheatpaste posters, sculpture, beadwork, and wearable
+- [Tructor 21](https://skinlabclothing.club/) - Murals, wheatpaste posters, sculpture, beadwork, and wearable
   design.
 - [Volatile21](https://www.volatile21.com/) - Photography that projects light and Bitcoin imagery
   onto bodies; physical prints in editions of 21 (artistic nudity).
@@ -412,7 +413,7 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
 - [Roger9000](https://www.roger9000.com/roger9000-epk) - Experimental songs about Bitcoin, Satoshi, and timechain mythology.
 - [Sara Jade](https://sarajademusic.com/) - San Diego keytar pop-rock artist; value-for-value early
   adopter featured on The Bitcoin Vinyl Record.
-- [Scardust](https://metalstorm.net/bands/band.php?band_id=13193) - Progressive metal band from the
+- [Scardust](https://scardust.co/) - Progressive metal band from the
   Revolution.Rocks Belgrade value-for-value lineup.
 - [Tatiana Moroz](https://www.tatianamoroz.com/) - Berklee-trained singer-songwriter active in Bitcoin since
   2012; experimented with Counterparty to fund and distribute her music, and put the album *Keep the

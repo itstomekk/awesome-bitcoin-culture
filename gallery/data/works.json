@@ -3158,22 +3158,28 @@
    "img": "kialara-1.webp",
    "w": 1200,
    "h": 1200,
-   "src": "https://kialara.com/wp-content/uploads/2026/09/kialara_remain_calm_pmg_front_web2.jpg"
+   "src": "https://kialara.com/wp-content/uploads/2024/12/rare_2.jpg"
   },
   {
    "img": "kialara-2.webp",
+   "w": 1200,
+   "h": 1200,
+   "src": "https://kialara.com/wp-content/uploads/2026/09/kialara_remain_calm_pmg_front_web2.jpg"
+  },
+  {
+   "img": "kialara-3.webp",
    "w": 445,
    "h": 445,
    "src": "https://kialara.com/wp-content/uploads/2016/03/kialara_gold.jpg"
   },
   {
-   "img": "kialara-3.webp",
+   "img": "kialara-4.webp",
    "w": 520,
    "h": 520,
    "src": "https://kialara.com/wp-content/uploads/2016/03/iJacx3S-1.jpg"
   },
   {
-   "img": "kialara-4.webp",
+   "img": "kialara-5.webp",
    "w": 664,
    "h": 664,
    "src": "https://kialara.com/wp-content/uploads/2016/11/soul_of_satoshi_giclee_print.jpg"
@@ -5934,33 +5940,39 @@
  "trevor-jones": [
   {
    "img": "trevor-jones-1.webp",
-   "w": 800,
+   "w": 894,
    "h": 1200,
-   "src": "https://www.trevorjonesart.com/wp-content/uploads/2026/01/Holy-Spirit-Now-Streaming-1.jpg"
+   "src": "https://www.trevorjonesart.com/wp-content/uploads/2024/01/The-Bitcoin-Angel-scaled.jpg"
   },
   {
    "img": "trevor-jones-2.webp",
-   "w": 1103,
-   "h": 1103,
-   "src": "https://www.trevorjonesart.com/wp-content/uploads/2026/01/iWitness.jpg"
+   "w": 1200,
+   "h": 1200,
+   "src": "https://www.trevorjonesart.com/wp-content/uploads/2024/01/Bitcoin-Bull-1-scaled.jpg"
   },
   {
    "img": "trevor-jones-3.webp",
    "w": 1200,
    "h": 1200,
-   "src": "https://www.trevorjonesart.com/wp-content/uploads/2024/01/Bitcoin-Bull-1.jpg"
+   "src": "https://www.trevorjonesart.com/wp-content/uploads/2024/01/The-Architect-Satoshi-Nakamoto-scaled.jpg"
   },
   {
    "img": "trevor-jones-4.webp",
-   "w": 1200,
+   "w": 948,
    "h": 1200,
-   "src": "https://www.trevorjonesart.com/wp-content/uploads/2024/01/Steampunk-Bull.jpg"
+   "src": "https://www.trevorjonesart.com/wp-content/uploads/2024/01/Cubist-Satoshi-2-scaled.jpg"
   },
   {
    "img": "trevor-jones-5.webp",
-   "w": 982,
-   "h": 1200,
-   "src": "https://www.trevorjonesart.com/wp-content/uploads/2024/11/Hodlonaut-1.jpg"
+   "w": 1200,
+   "h": 906,
+   "src": "https://www.trevorjonesart.com/wp-content/uploads/2024/01/Hodler-scaled.jpg"
+  },
+  {
+   "img": "trevor-jones-6.webp",
+   "w": 1200,
+   "h": 902,
+   "src": "https://www.trevorjonesart.com/wp-content/uploads/2024/01/Peter-Schiff-Wrestling-with-the-Angel-1-scaled.jpg"
   }
  ],
  "tructor-21": [

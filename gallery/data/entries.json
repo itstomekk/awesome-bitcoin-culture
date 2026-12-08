@@ -57,13 +57,13 @@
  {
   "id": "alex-schaefer",
   "name": "Alex Schaefer",
-  "url": "https://www.saatchiart.com/paintwithalex",
+  "url": "https://paintwithalex.com/",
   "desc": "Oil painting, expressionism; famous for the 2011 \"banks on fire\" series.",
   "room": "Visual Art",
   "roomLabel": "Visual Art",
   "roomIcon": "🎨",
   "sub": "Painters",
-  "host": "saatchiart.com"
+  "host": "paintwithalex.com"
  },
  {
   "id": "amy-digi",
@@ -134,13 +134,24 @@
  {
   "id": "blu3baer",
   "name": "Blu3baer",
-  "url": "https://timechainartmagazine.com/artist/blu3baer/",
+  "url": "https://www.blu3baer.art/works",
   "desc": "Acrylic paintings and limited prints reworking figures from films, games, myths, and Bitcoin memes.",
   "room": "Visual Art",
   "roomLabel": "Visual Art",
   "roomIcon": "🎨",
   "sub": "Painters",
-  "host": "timechainartmagazine.com"
+  "host": "blu3baer.art"
+ },
+ {
+  "id": "ca-danner",
+  "name": "CA Danner",
+  "url": "http://www.cadanner.com/",
+  "desc": "Original mixed-media paintings on linen, including the \"Satoshi White Paper\" collage series; auctioned via Bitcoin for the Arts. (X/Twitter)",
+  "room": "Visual Art",
+  "roomLabel": "Visual Art",
+  "roomIcon": "🎨",
+  "sub": "Painters",
+  "host": "cadanner.com"
  },
  {
   "id": "cyber-street-cyber",
@@ -320,7 +331,7 @@
  },
  {
   "id": "mx12art",
-  "name": "mx12art",
+  "name": "mx12Art",
   "url": "https://mx12.art/",
   "desc": "Painting and hand-painted wearable art linking proof of work to rebuilding identity after memory loss.",
   "room": "Visual Art",
@@ -350,6 +361,17 @@
   "roomIcon": "🎨",
   "sub": "Painters",
   "host": "en.pboy-art.com"
+ },
+ {
+  "id": "pepelangelo",
+  "name": "Pepelangelo",
+  "url": "https://pepelangelo.com/",
+  "desc": "Oil paintings recasting Pepe the Frog through classical art and portraiture, plus hand-finished canvas prints.",
+  "room": "Visual Art",
+  "roomLabel": "Visual Art",
+  "roomIcon": "🎨",
+  "sub": "Painters",
+  "host": "pepelangelo.com"
  },
  {
   "id": "petek",
@@ -465,7 +487,7 @@
   "id": "trevor-jones",
   "name": "Trevor Jones",
   "url": "https://www.trevorjonesart.com/",
-  "desc": "Oil paintings, prints, and bronze sculpture; \"The Architect - Satoshi Nakamoto\" was his first work sold for Bitcoin.",
+  "desc": "\"The Architect - Satoshi Nakamoto\" was his first artwork sold for Bitcoin, in 2018; the Canadian artist works across painting, sculpture, animation, augmented reality, and immersive exhibitions.",
   "room": "Visual Art",
   "roomLabel": "Visual Art",
   "roomIcon": "🎨",
@@ -559,17 +581,6 @@
   "roomIcon": "🎨",
   "sub": "Illustration & Digital Art",
   "host": "bitpopart.com"
- },
- {
-  "id": "ca-danner",
-  "name": "CA Danner",
-  "url": "http://www.cadanner.com/",
-  "desc": "Digital/print series, \"Satoshi White Paper Series\". Auctioned via Bitcoin for the Arts. (X/Twitter)",
-  "room": "Visual Art",
-  "roomLabel": "Visual Art",
-  "roomIcon": "🎨",
-  "sub": "Illustration & Digital Art",
-  "host": "cadanner.com"
  },
  {
   "id": "coldie",
@@ -691,17 +702,6 @@
   "roomIcon": "🎨",
   "sub": "Illustration & Digital Art",
   "host": "nogood.studio"
- },
- {
-  "id": "pepelangelo",
-  "name": "Pepelangelo",
-  "url": "https://pepelangelo.com/",
-  "desc": "Oil paintings recasting Pepe the Frog through classical art and portraiture, plus hand-finished canvas prints.",
-  "room": "Visual Art",
-  "roomLabel": "Visual Art",
-  "roomIcon": "🎨",
-  "sub": "Illustration & Digital Art",
-  "host": "pepelangelo.com"
  },
  {
   "id": "pepenardo-nardo",
@@ -916,7 +916,7 @@
   "id": "kialara",
   "name": "Kialara",
   "url": "https://kialara.com/",
-  "desc": "Collectible Bitcoin art objects in stainless steel, silver, and meteorite that double as secure storage; founded 2014.",
+  "desc": "Artist Maxfield Mellenbruch's practice since 2014: sculptural objects that double as Bitcoin storage, such as the gem-set \"Rare\", sold for 5.1 BTC.",
   "room": "Visual Art",
   "roomLabel": "Visual Art",
   "roomIcon": "🎨",
@@ -1102,13 +1102,13 @@
  {
   "id": "marcus-connor",
   "name": "Marcus Connor",
-  "url": "https://timechainartmagazine.com/artist/marcus-connor/",
+  "url": "https://bitcoincoaster.com/",
   "desc": "Wood, installations, and music; drew the \"Bitcoin Roller Coaster Guy\" meme.",
   "room": "Visual Art",
   "roomLabel": "Visual Art",
   "roomIcon": "🎨",
   "sub": "Mixed Media & Craft",
-  "host": "timechainartmagazine.com"
+  "host": "bitcoincoaster.com"
  },
  {
   "id": "missatoshi-girl-2",
@@ -1212,13 +1212,13 @@
  {
   "id": "tructor-21",
   "name": "Tructor 21",
-  "url": "https://tructor.co/",
+  "url": "https://skinlabclothing.club/",
   "desc": "Murals, wheatpaste posters, sculpture, beadwork, and wearable design.",
   "room": "Visual Art",
   "roomLabel": "Visual Art",
   "roomIcon": "🎨",
   "sub": "Mixed Media & Craft",
-  "host": "tructor.co"
+  "host": "skinlabclothing.club"
  },
  {
   "id": "volatile21",
@@ -1729,13 +1729,13 @@
  {
   "id": "scardust",
   "name": "Scardust",
-  "url": "https://metalstorm.net/bands/band.php?band_id=13193",
+  "url": "https://scardust.co/",
   "desc": "Progressive metal band from the Revolution.Rocks Belgrade value-for-value lineup.",
   "room": "Music & Performing Arts",
   "roomLabel": "Music & Performing Arts",
   "roomIcon": "🎵",
   "sub": "",
-  "host": "metalstorm.net"
+  "host": "scardust.co"
  },
  {
   "id": "tatiana-moroz",
