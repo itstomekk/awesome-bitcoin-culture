@@ -6,7 +6,7 @@ Sources (all read-only, nothing is posted or added):
   3. Nostr hashtags (#bitcoinart, #bitcoinartist, #artstr + bitcoin words) -> authors ranked by
      Brainstorm web of trust (NIP-85 scores relay), known accounts removed
 
-Usage: python tools/discovery/monthly_scan.py [--days 35] [--min-rank 40] [--out report.md]
+Usage (Nostr only covers tagged posts; X needs the paid route in x_scan.py): python tools/discovery/monthly_scan.py [--days 35] [--min-rank 40] [--out report.md]
 Needs nak (C:/Users/Lenovo/Hermes/tools/nak/nak.exe). Writes the report to stdout and --out.
 Candidates are LEADS only: a row needs its own page that shows the work (see curated-list-maintenance).
 """
@@ -16,7 +16,9 @@ import re
 import shutil
 import subprocess
 import time
+import tempfile
 import unicodedata
+import urllib.parse
 import urllib.request
 from collections import defaultdict
 from pathlib import Path
@@ -29,9 +31,11 @@ NAK = shutil.which("nak") or r"C:\Users\Lenovo\Hermes\tools\nak\nak.exe"
 BRAINSTORM = "wss://scores.brainstorm.world"
 BRAINSTORM_PK = "7e2bc300606d65fd285c7eca8d7ecb1b0085d14686d6c5950531952628316c89"
 RELAYS = ["wss://nos.lol", "wss://relay.primal.net", "wss://relay.damus.io", "wss://nostr.mom"]
-HASHTAGS = {  # tag -> must the text also mention bitcoin words?
-    "bitcoinart": False, "bitcoinartist": False, "timechainart": False,
-    "bitcoinpainting": False, "artstr": True,
+HASHTAGS = {  # tag -> must the text also mention bitcoin words? (broad art tags are firehoses without it)
+    "bitcoinart": False, "bitcoinartist": False, "timechainart": False, "bitcoinpainting": False,
+    "bitcoinculture": False, "bitcoinmusic": False, "bitcoinfilm": False, "bitcoinbook": False,
+    "artstr": True, "art": True, "artist": True, "nostrart": True, "painting": True, "sculpture": True,
+    "illustration": True, "music": True, "musicstr": True, "photography": True, "photostr": True,
 }
 BTC_WORDS = re.compile(r"bitcoin|btc\b|sats\b|satoshi|₿|lightning|timechain|orange.?pill|hodl", re.I)
 SKIP_HOSTS = {"x.com", "twitter.com", "youtube.com", "youtu.be", "instagram.com", "facebook.com", "linkedin.com",
@@ -210,6 +214,45 @@ def scan_nostr(k, days, min_rank):
     return rows, len(events), len(by), len(ranks), unscored
 
 
+X_QUERIES = ['#bitcoinart', '#bitcoinartist', '#bitcoinculture', '"bitcoin art" exhibition', '"bitcoin painting"',
+             '"bitcoin sculpture"', '"bitcoin documentary" new', '"bitcoin novel"', '"bitcoin album"', '"bitcoin film"']
+TASKFUEL = shutil.which("taskfuel") or str(Path.home() / ".local" / "bin" / "taskfuel.exe")
+
+
+def scan_x(k, days=35, min_likes=5):
+    """X has no free API: ottoai search via TaskFuel prepaid balance, about $0.005 per query (20 newest posts)."""
+    seen, by = {}, defaultdict(list)
+    for q in X_QUERIES:
+        with tempfile.NamedTemporaryFile(suffix=".json", delete=False) as f:
+            out = f.name
+        enc = urllib.parse.quote(q + " -is:retweet lang:en")
+        try:
+            subprocess.run([TASKFUEL, "call", f"https://x402.ottoai.services/tweet-search?query={enc}", "--max-amount", "0.01",
+                            "--output", out], stdin=subprocess.DEVNULL, capture_output=True, timeout=90)
+            data = json.loads(Path(out).read_text(encoding="utf8"))["data"]["tweets"]
+        except Exception:
+            data = []
+        for t in data:
+            seen[t["id"]] = t
+    cutoff = time.strftime("%Y-%m-%d", time.localtime(time.time() - days * 86400))
+    for t in seen.values():
+        if t.get("createdAt", "9")[:10] < cutoff:
+            continue
+        h = t["author"].lstrip("@")
+        if h.lower() in k["xs"] or norm(h) in k["readme_norm"]:
+            continue
+        by[h].append(t)
+    rows = []
+    for h, v in by.items():
+        likes = max(t.get("likes", 0) for t in v)
+        if likes < min_likes and len(v) < 2:
+            continue
+        v.sort(key=lambda t: -t.get("likes", 0))
+        rows.append((likes, len(v), h, v[0]["url"], re.sub(r"\s+", " ", v[0]["text"])[:130]))
+    rows.sort(reverse=True)
+    return rows, len(seen)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=35)
@@ -234,7 +277,11 @@ def main():
             L.append(f"- {'rank ' + str(r['rank']) if r['rank'] >= 0 else 'UNSCORED (outside web of trust)'} | {r['posts']} posts, {r['imgs']} with images{' | COPY-PASTE?' if r['dup'] else ''} | "
                      f"https://njump.me/{r['ev']} | {r['sample']}")
         L += [""]
-    L += ["Manual (no API): X accounts of Timechain Art Magazine and Bitcoin For The Arts; Instagram hashtags; Bitcoin Arts Park / Midwest exhibitor lists."]
+    if "x" not in skip:
+        rows, n = scan_x(k, a.days)
+        L += [f"## 4. X searches ({n} posts from {len(X_QUERIES)} queries, accounts we already list removed, >= 5 likes or 2+ posts; costs about $0.05)"]
+        L += [f"- @{h} | {lk} likes, {c} posts | {u} | {tx}" for lk, c, h, u, tx in rows[:30]] + [""]
+    L += ["Manual (no feed): Instagram hashtags; Bitcoin Arts Park / Midwest exhibitor lists; Timechain and BFTA X timelines are covered by the X searches only when they use the tags."]
     text = "\n".join(L)
     if a.out:
         Path(a.out).parent.mkdir(parents=True, exist_ok=True)
