@@ -305,7 +305,7 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   monetary sovereignty ("Libertas Ex Arte").
 - [Shamshad](https://x.com/0711_BTC) - Handwritten images built entirely from readable text,
   including a Bitcoin Whitepaper edition; editions produced by his son Schatoshi.
-- [Tructor 21](https://skinlabclothing.club/) - Murals, wheatpaste posters, sculpture, beadwork, and wearable
+- [Tructor 21](https://tructor.co/) - Murals, wheatpaste posters, sculpture, beadwork, and wearable
   design.
 - [Volatile21](https://www.volatile21.com/) - Photography that projects light and Bitcoin imagery
   onto bodies; physical prints in editions of 21 (artistic nudity).
