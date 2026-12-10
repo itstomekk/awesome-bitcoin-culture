@@ -1452,6 +1452,17 @@
   "host": "shamory.com"
  },
  {
+  "id": "hunting-time",
+  "name": "Hunting Time",
+  "url": "https://huntingtimenovel.com/",
+  "desc": "Martin Warwick's dystopian thriller series about Bitcoin, AI, and surveillance.",
+  "room": "Literature",
+  "roomLabel": "Literature",
+  "roomIcon": "📚",
+  "sub": "",
+  "host": "huntingtimenovel.com"
+ },
+ {
   "id": "konsensus",
   "name": "Konsensus",
   "url": "https://konsensus.net",

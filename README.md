@@ -356,6 +356,7 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
 - [Goodnight Bitcoin](https://shamory.com/product/goodnight-bitcoin/) - Board book by Scott and
   Mallory Sibley (SHAmory) in which two monsters, Satoshi and Hal, create Bitcoin; the same authors
   wrote *If You Give a Monster a Bitcoin*.
+- [Hunting Time](https://huntingtimenovel.com/) - Martin Warwick's dystopian thriller series about Bitcoin, AI, and surveillance.
 - [Konsensus](https://konsensus.net) - Publishing house for sovereignty-themed books and essays; no
   trackers, no cookies, no consent banner.
 - [Kontext](https://primal.net/p/npub1qfc7rwddjl3lzhkhgge8ch82xjfm6e3gqcgk8zm6pahz3tvvl7gq88xnrh) - Estonian
