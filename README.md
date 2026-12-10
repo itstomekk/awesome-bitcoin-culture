@@ -113,7 +113,6 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
 - [Jake Allen](https://www.artworkbyja.com/) - Acrylic paintings on canvas and custom-painted
   objects, including a Bitcoin guitar.
 - [Johnny Dollar](https://johnnydollar.art/) - Post-pop surrealism, cypherpunk themes, pseudonymous.
-  Represented by Bitcoin Art Gallery Wynwood.
 - [Josie Bellini](https://josie.io/) - Paintings and editioned prints on Bitcoin themes, including
   "The People" (We Are Satoshi) and "Free Ross".
 - [Jure Kastelic](https://www.whitecrypt.com/jure-kastelic) - Bitcoin-mythology painting; also works
