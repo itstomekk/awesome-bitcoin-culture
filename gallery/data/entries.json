@@ -1540,6 +1540,17 @@
   "host": "bookofbitcoin.org"
  },
  {
+  "id": "the-bushido-of-bitcoin",
+  "name": "The Bushido of Bitcoin",
+  "url": "https://www.bushidoofbitcoin.com/",
+  "desc": "Aleksandar Svetski's book on the virtue and character a world on a Bitcoin standard will need, with a foreword by Ross Stevens; buy it with Bitcoin or on Amazon.",
+  "room": "Literature",
+  "roomLabel": "Literature",
+  "roomIcon": "📚",
+  "sub": "",
+  "host": "bushidoofbitcoin.com"
+ },
+ {
   "id": "the-genesis-code-block-one",
   "name": "The Genesis Code: Block One",
   "url": "https://eggore.com/",
@@ -1582,6 +1593,17 @@
   "roomIcon": "🎵",
   "sub": "",
   "host": "ainsleycostello.com"
+ },
+ {
+  "id": "annonymal",
+  "name": "Annonymal",
+  "url": "https://wavlake.com/annonymal",
+  "desc": "Anonymous six-piece heavy metal band that sings only about Bitcoin history and philosophy; releases on Wavlake, with a second-album campaign on Geyser.",
+  "room": "Music & Performing Arts",
+  "roomLabel": "Music & Performing Arts",
+  "roomIcon": "🎵",
+  "sub": "",
+  "host": "wavlake.com"
  },
  {
   "id": "benjamin-ella",

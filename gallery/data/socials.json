@@ -64,6 +64,12 @@
   "x": "https://x.com/AmyDiGi",
   "youtube": "https://www.youtube.com/channel/UClb3XD_BH2Xd5UPgy3PwO2Q"
  },
+ "annonymal": {
+  "x": "https://x.com/Annonymal_btc",
+  "nostr": "https://primal.net/p/npub1t3mef4r3zksmzvapjeea2u6xefy56dnn09zcmr5chuj2fx9tc34ss2hc9n",
+  "instagram": "https://www.instagram.com/annonymal_btc/",
+  "youtube": "https://www.youtube.com/@annonymal"
+ },
  "archjourney": {
   "nostr": "https://primal.net/p/npub1qhjxfxpjm7udr0agr6nuhuwf9383e4g9907g64r9hf6y4fh6t6uqpcp36k"
  },
@@ -1103,6 +1109,10 @@
   "nostr": "https://primal.net/p/npub1kl6j2296mvw05ng6m86n4ra34ytycxqxv8df2nx6hk9ytkr06amq3kg5ku",
   "x": "https://x.com/ClayEnos",
   "youtube": "https://www.youtube.com/@thebitcoinmuse"
+ },
+ "the-bushido-of-bitcoin": {
+  "x": "https://x.com/SvetskiWrites",
+  "instagram": "https://www.instagram.com/svetskiwrites/"
  },
  "the-complete-satoshi": {
   "nostr": "https://primal.net/p/npub1wzc9lz2f40azl98shkjewx3pywg5e5alwqxg09ew2mdyeey0c2rqaespmf",

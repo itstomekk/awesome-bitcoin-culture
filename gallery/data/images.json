@@ -721,6 +721,14 @@
   "manual": true,
   "src": "harvest"
  },
+ "the-bushido-of-bitcoin": {
+  "img": "img/the-bushido-of-bitcoin.webp",
+  "color": "#383232",
+  "w": 720,
+  "h": 1024,
+  "manual": true,
+  "src": "https://www.bushidoofbitcoin.com/"
+ },
  "the-genesis-code-block-one": {
   "img": "img/the-genesis-code-block-one.webp",
   "color": "#cfc7b7",
@@ -1827,6 +1835,14 @@
   "w": 300,
   "h": 300,
   "src": "https://f4.bcbits.com/img/0031448958_23.jpg"
+ },
+ "annonymal": {
+  "img": "img/annonymal.webp",
+  "color": "#4a3d35",
+  "w": 500,
+  "h": 500,
+  "manual": true,
+  "src": "https://wavlake.com/annonymal"
  },
  "benjamin-ella": {
   "img": "img/benjamin-ella.webp",

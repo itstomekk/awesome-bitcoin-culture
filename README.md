@@ -377,6 +377,9 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
 - [The Book of ₿itcoin](https://www.bookofbitcoin.org/) - Free online satire that retells Bitcoin's
   history and ideas in the voice of scripture, with fact-check sections; written under the pen name
   Eric.
+- [The Bushido of Bitcoin](https://www.bushidoofbitcoin.com/) - Aleksandar Svetski's book on the virtue
+  and character a world on a Bitcoin standard will need, with a foreword by Ross Stevens; buy it with
+  Bitcoin or on Amazon.
 - [The Genesis Code: Block One](https://eggore.com/) - Free near-future political satire by E. G.
   Gore about money, power, and who gets to print belief.
 - [The Satoshi Era](https://konsensus.net/book/the-satoshi-era) - Dystopian sci-fi thriller set in
@@ -388,6 +391,8 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
 - [Aaron Koenig](https://aaron-koenig.net/albums/laser-eyes/) - 13 original songs about Bitcoin and liberty on *Laser Eyes*.
 - [Ainsley Costello](https://ainsleycostello.com) - Singer-songwriter; first artist on Wavlake to
   hit 1 million sats, plays the Bitcoin conference circuit.
+- [Annonymal](https://wavlake.com/annonymal) - Anonymous six-piece heavy metal band that sings only
+  about Bitcoin history and philosophy; releases on Wavlake, with a second-album campaign on Geyser.
 - [Benjamin Ella](https://www.instagram.com/benjaminfwella) - Choreographer and former Royal Ballet
   soloist (17 seasons); talks about Bitcoin and sound money in *Share Your Bitcoin Journey*, episode 4.
 - [Circle the Earth](https://circletheearth.band) - Los Angeles band with members from four
