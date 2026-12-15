@@ -627,6 +627,17 @@
   "host": "herecomesbitcoin.org"
  },
  {
+  "id": "lucho-poletti",
+  "name": "Lucho Poletti",
+  "url": "https://luchopoletti.com",
+  "desc": "Digital Bitcoin propaganda art built around the Satoshi mask, known for Ten Decrees, Bank Runners, and Bitcoin Certificates. Limited edition prints, acrylic panels, and animated digital artwork.",
+  "room": "Visual Art",
+  "roomLabel": "Visual Art",
+  "roomIcon": "🎨",
+  "sub": "Illustration & Digital Art",
+  "host": "luchopoletti.com"
+ },
+ {
   "id": "luis-simo",
   "name": "Luis Simo",
   "url": "https://scarce.city/creators/luis-simo",
@@ -1307,17 +1318,6 @@
   "roomIcon": "🎨",
   "sub": "Design & Merch",
   "host": "justlenasart.com"
- },
- {
-  "id": "lucho-poletti",
-  "name": "Lucho Poletti",
-  "url": "https://luchopoletti.com",
-  "desc": "Visual/graphic art, also apparel.",
-  "room": "Visual Art",
-  "roomLabel": "Visual Art",
-  "roomIcon": "🎨",
-  "sub": "Design & Merch",
-  "host": "luchopoletti.com"
  },
  {
   "id": "mr-crown",

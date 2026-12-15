@@ -190,6 +190,9 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   conceptual design with cyberpunk aesthetics on Bitcoin, privacy, and sovereignty.
 - [Here Comes Bitcoin](https://herecomesbitcoin.org/) - License-free PNG and SVG library of Bitty,
   the Bitcoin puppet from *Who Is Bitcoin?*, free to use in any project.
+- [Lucho Poletti](https://luchopoletti.com) - Digital Bitcoin propaganda art built around the Satoshi
+  mask, known for Ten Decrees, Bank Runners, and Bitcoin Certificates. Limited edition prints, acrylic
+  panels, and animated digital artwork.
 - [Luis Simo](https://scarce.city/creators/luis-simo) - Pixel mosaic, "Pepernica".
 - [Maxis Club](https://maxisclub.carrd.co/) - Meme art and satire; a daily series aiming for 2,100
   memes, echoing the 21 million cap. ([X/Twitter](https://x.com/MaxisClub),
@@ -325,7 +328,6 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
 - [Le Pleb Royale](https://plebroyale.com/) - Prints, posters, stickers, and pins for the Bitcoin
   community, including a BTCPay Server series.
 - [Lena](https://justlenasart.com/) - Apparel and jewelry design for the Bitcoin community.
-- [Lucho Poletti](https://luchopoletti.com) - Visual/graphic art, also apparel.
 - [Mr.Crown](https://renarchy.com/) - Poster and clothing graphics under the Renarchy project:
   privacy, cypherpunk culture, streetwear.
 - [Ronin 21](https://ronin21.xyz/) - "Decentralized Racing": Bitcoin and Nostr racing-themed
