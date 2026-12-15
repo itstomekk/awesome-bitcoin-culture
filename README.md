@@ -739,6 +739,8 @@ Three exceptions worth naming directly here, since they're culture-first rather 
   sats to survive eliminations decided by block hashes.
 - [Hashteroids](https://hashteroids.btcdir.org) - Asteroids clone with credits bought over Lightning
   and high scores posted to Nostr.
+- [Hero of Bitcoin](https://heroofbitcoin.xyz) - Game Boy-compatible pixel-art platformer through
+  El Salvador; find all 21 bitcoin.
 - [Jippi](https://jippi.app) - Pokémon GO-style AR game: catch Bitcoin Beasts by answering Bitcoin
   trivia and earn sats.
 - [Maximalist - Episode 1](https://fullyard.itch.io/maximalist-episode-1) - Mega Man-style

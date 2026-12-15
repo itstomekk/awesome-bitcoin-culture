@@ -2188,6 +2188,14 @@
   "src": "https://herecomesbitcoin.org/assets/HereComesBitcoinAssets/American-gothic-bitcoin.png",
   "manual": true
  },
+ "hero-of-bitcoin": {
+  "img": "img/hero-of-bitcoin.webp",
+  "color": "#929287",
+  "w": 720,
+  "h": 720,
+  "manual": true,
+  "src": "https://heroofbitcoin.xyz/assets/images/digital-volcano-hero.jpg"
+ },
  "the-retrograde": {
   "img": "img/the-retrograde.webp",
   "color": "#292929",

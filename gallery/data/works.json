@@ -2645,6 +2645,32 @@
    "src": "https://www.herecomesbitcoin.org/_next/image?url=%2Fassets%2FHereComesBitcoinAssets%2Fcount.png&w=640&q=75&dpl=dpl_MT18kZ1DHaaBfYTiyZ7icJMJED7A"
   }
  ],
+ "hero-of-bitcoin": [
+  {
+   "img": "hero-of-bitcoin-1.webp",
+   "w": 960,
+   "h": 864,
+   "src": "https://demo.heroofbitcoin.xyz"
+  },
+  {
+   "img": "hero-of-bitcoin-2.webp",
+   "w": 960,
+   "h": 864,
+   "src": "https://demo.heroofbitcoin.xyz"
+  },
+  {
+   "img": "hero-of-bitcoin-3.webp",
+   "w": 960,
+   "h": 864,
+   "src": "https://demo.heroofbitcoin.xyz"
+  },
+  {
+   "img": "hero-of-bitcoin-4.webp",
+   "w": 960,
+   "h": 864,
+   "src": "https://demo.heroofbitcoin.xyz"
+  }
+ ],
  "hitomi-matsui": [
   {
    "img": "hitomi-matsui-1.webp",

@@ -3036,6 +3036,17 @@
   "host": "hashteroids.btcdir.org"
  },
  {
+  "id": "hero-of-bitcoin",
+  "name": "Hero of Bitcoin",
+  "url": "https://heroofbitcoin.xyz",
+  "desc": "Game Boy-compatible pixel-art platformer through El Salvador; find all 21 bitcoin.",
+  "room": "Games",
+  "roomLabel": "Games",
+  "roomIcon": "🎮",
+  "sub": "Video Games",
+  "host": "heroofbitcoin.xyz"
+ },
+ {
   "id": "jippi",
   "name": "Jippi",
   "url": "https://jippi.app",
