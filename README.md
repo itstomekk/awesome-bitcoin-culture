@@ -712,8 +712,8 @@ Three exceptions worth naming directly here, since they're culture-first rather 
 
 </summary>
 
-- [BitByBit RUN](https://run.bitbybit.com.ar/) - Multiplayer runner race over Nostr relays where
-  rivals can zap the winner real sats.
+- [BitByBit RUN](https://run.bitbybit.com.ar/) - Racing game by Analía, built at a La Crypta hackathon, that teaches Bitcoin
+  culture and scam awareness; multiplayer over Nostr, the winner gets zapped sats.
 - [Bitcoin Mining Block Simulator](https://bitpolito-mining-game.vercel.app) - Educational game by
   BitPolito: pick mempool transactions, build a block header, and find a valid nonce.
 - [Bitcoin VR](https://store.steampowered.com/app/615460) - VR forest where you watch live Bitcoin

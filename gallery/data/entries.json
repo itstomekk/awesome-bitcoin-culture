@@ -2885,7 +2885,7 @@
   "id": "bitbybit-run",
   "name": "BitByBit RUN",
   "url": "https://run.bitbybit.com.ar/",
-  "desc": "Multiplayer runner race over Nostr relays where rivals can zap the winner real sats.",
+  "desc": "Racing game by Analía, built at a La Crypta hackathon, that teaches Bitcoin culture and scam awareness; multiplayer over Nostr, the winner gets zapped sats.",
   "room": "Games",
   "roomLabel": "Games",
   "roomIcon": "🎮",
