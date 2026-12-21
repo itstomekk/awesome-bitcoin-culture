@@ -381,7 +381,7 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   and character a world on a Bitcoin standard will need, with a foreword by Ross Stevens; buy it with
   Bitcoin or on Amazon.
 - [The Genesis Code: Block One](https://eggore.com/) - Free near-future political satire by E. G.
-  Gore about money, power, and who gets to print belief.
+  Gore about money, power, and who gets to print belief. Also a free [audiobook](https://eggore.com/listen) and on [Spotify](https://open.spotify.com/show/0K60eRAwQUQ9swtEdpfp3k).
 - [The Satoshi Era](https://konsensus.net/book/the-satoshi-era) - Dystopian sci-fi thriller set in
   2139, by the pseudonymous Bill Halving (Konsensus), in which a future Satoshi resists an AI-ruled
   surveillance society.
