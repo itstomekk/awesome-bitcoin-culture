@@ -2395,6 +2395,26 @@
    "src": "https://free-market-simpson.is/wp-content/uploads/2023/08/Dont-tread-on-me-140x100-1.jpg"
   }
  ],
+ "friends-of-satoshi": [
+  {
+   "img": "friends-of-satoshi-1.webp",
+   "w": 750,
+   "h": 500,
+   "src": "https://friendsofsatoshi.com/img/physical/bitcoinpenny.jpg"
+  },
+  {
+   "img": "friends-of-satoshi-2.webp",
+   "w": 750,
+   "h": 500,
+   "src": "https://friendsofsatoshi.com/img/physical/fos-card.jpg"
+  },
+  {
+   "img": "friends-of-satoshi-3.webp",
+   "w": 750,
+   "h": 500,
+   "src": "https://friendsofsatoshi.com/img/physical/fos-coin.jpg"
+  }
+ ],
  "fzero": [
   {
    "img": "fzero-1.webp",
@@ -2949,6 +2969,26 @@
    "w": 1200,
    "h": 900,
    "src": "https://www.artworkbyja.com/images/19.jpg"
+  }
+ ],
+ "jeroen-goeijers": [
+  {
+   "img": "jeroen-goeijers-1.webp",
+   "w": 500,
+   "h": 500,
+   "src": "https://i1.sndcdn.com/artworks-000503792019-pv56u4-t500x500.jpg"
+  },
+  {
+   "img": "jeroen-goeijers-2.webp",
+   "w": 1200,
+   "h": 501,
+   "src": "https://i.ytimg.com/vi/CifZPPOWKgI/maxresdefault.jpg"
+  },
+  {
+   "img": "jeroen-goeijers-3.webp",
+   "w": 600,
+   "h": 600,
+   "src": "https://jeroengoeijers.com/covers/el-salvador-2-0-bright.webp"
   }
  ],
  "jippi": [

@@ -669,11 +669,11 @@
  },
  "puzzle": {
   "img": "img/puzzle.webp",
-  "color": "#223d6f",
+  "color": "#3c3247",
   "w": 720,
-  "h": 400,
+  "h": 440,
   "manual": true,
-  "src": "harvest"
+  "src": "https://puzzlingpuzzle.art/wp-content/uploads/2025/07/Tabbi-Bit-Coin_03.jpg"
  },
  "statue-of-satoshi": {
   "img": "img/statue-of-satoshi.webp",
@@ -2421,5 +2421,21 @@
   "w": 720,
   "h": 1080,
   "src": "https://static.wixstatic.com/media/30ce44_ba6fb88a4a014433a04048babd2a8f50~mv2.jpg/v1/fill/w_2500,h_3750,al_c/30ce44_ba6fb88a4a014433a04048babd2a8f50~mv2.jpg"
+ },
+ "friends-of-satoshi": {
+  "img": "img/friends-of-satoshi.webp",
+  "color": "#444348",
+  "w": 720,
+  "h": 440,
+  "manual": true,
+  "src": "https://friendsofsatoshi.com/img/physical/miner-sculpture.jpg"
+ },
+ "jeroen-goeijers": {
+  "img": "img/jeroen-goeijers.webp",
+  "color": "#534136",
+  "w": 720,
+  "h": 440,
+  "manual": true,
+  "src": "https://i.ytimg.com/vi/D7r4_D0eTUo/maxresdefault.jpg"
  }
 }

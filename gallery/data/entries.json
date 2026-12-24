@@ -33,6 +33,17 @@
   "host": "crypsi.com"
  },
  {
+  "id": "friends-of-satoshi",
+  "name": "Friends of Satoshi",
+  "url": "https://www.youtube.com/@FriendsofSatoshi",
+  "desc": "Copyleft collective making Bitcoin music videos and spoken-word pieces.",
+  "room": "Visual Art",
+  "roomLabel": "Visual Art",
+  "roomIcon": "🎨",
+  "sub": "Collectives",
+  "host": "youtube.com"
+ },
+ {
   "id": "machakos-bitcoin-academy-visima-21",
   "name": "Machakos Bitcoin Academy: Visima 21",
   "url": "https://www.bitcoinforthearts.org/artists/visima-21",
@@ -1648,6 +1659,17 @@
   "roomIcon": "🎵",
   "sub": "",
   "host": "ivylumi.com"
+ },
+ {
+  "id": "jeroen-goeijers",
+  "name": "Jeroen Goeijers",
+  "url": "https://jeroengoeijers.com",
+  "desc": "Dutch composer; composed and played the Bitcoin piano album El Salvador 2.0 himself.",
+  "room": "Music & Performing Arts",
+  "roomLabel": "Music & Performing Arts",
+  "roomIcon": "🎵",
+  "sub": "",
+  "host": "jeroengoeijers.com"
  },
  {
   "id": "joe-martin",

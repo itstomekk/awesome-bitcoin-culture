@@ -72,6 +72,8 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   easier to use; publishes the open-source Bitcoin Design Guide.
 - [Crypsi](https://crypsi.com/) - Anonymous collective making hand-stencilled spray-paint canvases
   on Bitcoin themes since 2014.
+- [Friends of Satoshi](https://www.youtube.com/@FriendsofSatoshi) - Copyleft collective making Bitcoin
+  music videos and spoken-word pieces.
 - [Machakos Bitcoin Academy: Visima 21](https://www.bitcoinforthearts.org/artists/visima-21) - Planned
   trail of 21 murals in Machakos, Kenya, each painted by an artist the academy chooses; built with
   Bitcoin for the Arts and paid in stages as stations are finished (in progress).
@@ -401,6 +403,8 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   independent artists over Lightning.
 - [Ivy Lumi](https://ivylumi.com) - Singer-songwriter; debut EP *The Cure* (2025) was funded through
   a Geyser campaign.
+- [Jeroen Goeijers](https://jeroengoeijers.com) - Dutch composer; composed and played the Bitcoin piano
+  album *El Salvador 2.0* himself.
 - [Joe Martin](https://wavlake.com/joe-martin) - UK singer-songwriter; early Wavlake and Fountain
   adopter earning more in sats than from streaming.
 - [Josh Rogan](https://joshrogan.com) - Los Angeles Americana and soul singer-songwriter; his debut
