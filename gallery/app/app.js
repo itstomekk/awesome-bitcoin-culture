@@ -213,11 +213,12 @@
     return p.length ? "#" + p.join("&") : "";
   }
   var lastHash = "";
-  // address key: the short entry anchor is shown as /a/<id>/ (that page carries the entry's preview card)
+  // address key: an open entry is shown as /a/<id>/ (that page carries the entry's preview card)
   function navKey() { return location.pathname + location.hash; }
   function writeHash() {
-    var h = hashString(), web = /^https?:$/.test(location.protocol), m = /^#([^&=]+)$/.exec(h), home = location.pathname.indexOf("/a/") === 0 ? "/" : location.pathname;
-    var url = web && m && byId.hasOwnProperty(decodeURIComponent(m[1])) ? "/a/" + m[1] + "/" : (h ? home + location.search + h : home + location.search);
+    var h = hashString(), web = /^https?:$/.test(location.protocol), home = location.pathname.indexOf("/a/") === 0 ? "/" : location.pathname;
+    // an open entry always shows /a/<id>/, even with a search or room filter: a copied "#..." link only gets the site card
+    var url = web && state.open && state.suggest === null && byId.hasOwnProperty(state.open) ? "/a/" + encodeURIComponent(state.open) + "/" : (h ? home + location.search + h : home + location.search);
     if (url === location.pathname + location.search + location.hash || (!h && url === location.pathname + location.search)) { lastHash = navKey(); return; }
     try { history.replaceState(null, "", url); }
     catch (_) { /* file:// quirks: leave the address as is */ }
