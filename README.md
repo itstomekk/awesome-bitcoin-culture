@@ -237,7 +237,7 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
 
 ### Sculpture & Objects
 
-- [Adam Kadmon](https://adamkadmon.my.canva.site/bitcoinart) - Carved wood panels and gilded
+- [Adam Kadmon](https://kadmonart.com/) - Carved wood panels and gilded
   mixed-media sculpture; "The Bitcoin Religion" series.
 - [Antonio Batzu](https://www.antoniobatzu.com/) - Ceramic sculpture in clay, lusters, and gold;
   *Ichthys* forms tie Bitcoin to ancient symbolism.
