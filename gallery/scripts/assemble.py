@@ -58,7 +58,8 @@ def static_list(data):
                     out.append(f"<h3>{e(sub)}</h3>")
                 out.append("<ul>")
                 open_ul = True
-            out.append(f'<li><a href="{e(tagged(en["url"]), quote=True)}" rel="noopener">{e(en["name"])}</a> - {e(en["desc"])}</li>')
+            out.append(f'<li><a href="/a/{en["id"]}/">{e(en["name"])}</a> - {e(en["desc"])} '
+                       f'<a href="{e(tagged(en["url"]), quote=True)}" rel="noopener">{e(en.get("host") or en["url"])}</a></li>')
         if open_ul:
             out.append("</ul>")
         out.append("</section>")
@@ -111,11 +112,13 @@ def llms_txt(data):
     return "\n".join(lines).replace("\n\n\n", "\n\n").strip() + "\n"
 
 
-def entry_pages(data):
-    """dist/a/<id>/index.html: one shareable URL per entry with its own title, description and og:image
-    (shared/og/<id>.jpg from og_cards.py, else the site card). Link-preview bots read the tags; people are sent
-    straight on to /#<id>, because '#' links alone can never carry their own preview."""
+def entry_pages(data, shell):
+    """dist/a/<id>/index.html: the gallery itself, with that entry's own title, description, canonical, og:image and
+    plain HTML content. app.js reads /a/<id>/ and opens the entry, so it looks the same as /#<id>.
+    Never redirect from here: search engines drop a redirecting URL, so the entry could not be found by name."""
     e = html.escape
+    # the address is two folders deep, so every relative src/href in the page has to start at the root
+    shell = re.sub(r'(\s(?:src|href))="(?![a-z]+:|/|#)', r'\1="/', shell)
     for en in data["entries"]:
         url = f"{SITE}a/{en['id']}/"
         card = DIST / "shared" / "og" / (en["id"] + ".jpg")
@@ -123,31 +126,43 @@ def entry_pages(data):
         where = data_room(data, en)
         title = f"{en['name']} - Awesome Bitcoin Culture"
         desc = " ".join(en["desc"].split()) or f"{en['name']} in {where} on Awesome Bitcoin Culture."
-        dest = "/#" + en["id"]
-        page = (
-            '<!doctype html><html lang="en"><head><meta charset="utf-8">'
-            '<meta name="viewport" content="width=device-width, initial-scale=1">'
-            f"<title>{e(title)}</title>"
-            f'<meta name="description" content="{e(desc, quote=True)}">'
-            f'<link rel="canonical" href="{url}"><link rel="icon" href="/favicon.svg">'
-            '<meta property="og:type" content="website"><meta property="og:site_name" content="Awesome Bitcoin Culture">'
-            f'<meta property="og:title" content="{e(en["name"], quote=True)}">'
-            f'<meta property="og:description" content="{e(desc, quote=True)}">'
-            f'<meta property="og:url" content="{url}">'
-            f'<meta property="og:image" content="{img}">'
-            '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
-            f'<meta property="og:image:alt" content="{e(en["name"], quote=True)} on Awesome Bitcoin Culture">'
-            '<meta name="twitter:card" content="summary_large_image">'
-            f'<meta name="twitter:title" content="{e(en["name"], quote=True)}">'
-            f'<meta name="twitter:description" content="{e(desc, quote=True)}">'
-            f'<meta name="twitter:image" content="{img}">'
-            f'<script>location.replace("{dest}"+(location.search||""));</script>'
-            f'<noscript><meta http-equiv="refresh" content="0;url={dest}"></noscript>'
-            '</head><body style="font-family:system-ui,sans-serif;max-width:36rem;margin:12vh auto;padding:0 1rem">'
-            f'<p><a href="/">Awesome Bitcoin Culture</a> &rsaquo; {e(where)}</p>'
-            f'<h1>{e(en["name"])}</h1><p>{e(desc)}</p>'
-            f'<p><a href="{e(tagged(en["url"]), quote=True)}" rel="noopener">{e(en["host"] or en["url"])}</a></p>'
-            f'<p><a href="{dest}">Open in the gallery</a></p></body></html>\n')
+        page = shell
+
+        def put(pattern, value, count=1):
+            nonlocal page
+            page, n = re.subn(pattern, lambda m: m.group(1) + e(value, quote=True) + m.group(2), page, count=count)
+            assert n == count, f"index.html: {pattern} not found"
+
+        put(r"(<title>)[^<]*(</title>)", title)
+        put(r'(<meta name="description" content=")[^"]*(")', desc)
+        put(r'(<link rel="canonical" href=")[^"]*(")', url)
+        put(r'(<meta property="og:url" content=")[^"]*(")', url)
+        for kind, key in (("property", "og"), ("name", "twitter")):
+            put(rf'(<meta {kind}="{key}:title" content=")[^"]*(")', en["name"])
+            put(rf'(<meta {kind}="{key}:description" content=")[^"]*(")', desc)
+            put(rf'(<meta {kind}="{key}:image" content=")[^"]*(")', img)
+            put(rf'(<meta {kind}="{key}:image:alt" content=")[^"]*(")', f"{en['name']} on Awesome Bitcoin Culture")
+
+        alt = e(en["name"], quote=True)
+        body = [f'<div class="seo-static"><section><p>{e(where)}</p><h1>{e(en["name"])}</h1><p>{e(desc)}</p>'
+                f'<p><a href="{e(tagged(en["url"]), quote=True)}" rel="noopener">{e(en.get("host") or en["url"])}</a></p>']
+        pics = [f"img/{en['img']}"] if en.get("img") else []
+        pics += [f"works/{w[0]}" for w in en.get("wk") or []]
+        body += [f'<img src="/shared/{e(x)}" alt="{alt}, picture {i}" loading="lazy" style="max-width:100%">'
+                 for i, x in enumerate(pics, 1)]
+        peers = [x for x in data["entries"] if x["room"] == en["room"] and x["sub"] == en["sub"]]
+        at = peers.index(en)
+        related = [peers[(at + i) % len(peers)] for i in range(1, min(7, len(peers)))]
+        if related:
+            body.append(f"<h2>More in {e(where)}</h2><ul>" + "".join(
+                f'<li><a href="/a/{x["id"]}/">{e(x["name"])}</a></li>' for x in related) + "</ul>")
+        body.append('<p><a href="/">Awesome Bitcoin Culture</a></p></section></div>')
+        page = page.replace('<div id="rows"></div>', '<div id="rows">' + "".join(body) + "</div>", 1)
+
+        crumbs = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(
+                [("Awesome Bitcoin Culture", SITE), (en["name"], url)], 1)]}, ensure_ascii=False).replace("</", "<\\/")
+        page = page.replace("</head>", f'<script type="application/ld+json">{crumbs}</script>\n</head>', 1)
         d = DIST / "a" / en["id"]
         d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(page, encoding="utf-8")
@@ -159,10 +174,10 @@ def data_room(data, en):
 
 
 def seo(data):
-    entry_pages(data)
     p = DIST / "index.html"
     t = p.read_text(encoding="utf-8")
     assert '<div id="rows"></div>' in t, "index.html: #rows placeholder not found"
+    entry_pages(data, t)
     t = t.replace('<div id="rows"></div>', '<div id="rows">' + static_list(data) + "</div>", 1)
     t = t.replace("</head>", json_ld(data) + "</head>", 1)
     p.write_text(t, encoding="utf-8")
