@@ -170,7 +170,8 @@ def brainstorm_ranks(pks):
         args = ["-k", "30382", "-a", BRAINSTORM_PK]
         for p in chunk:
             args += ["-d", p]
-        args += ["-l", "200", BRAINSTORM]
+        # The relay demands a NIP-50 token from anonymous readers; the -a filter already limits results to our scorer.
+        args += ["-l", "200", "--search", "include:spam", BRAINSTORM]
         evs = nak_req(args) or nak_req(args)
         for e in evs:
             d = next((t[1] for t in e["tags"] if t[0] == "d"), None)
@@ -273,6 +274,8 @@ def main():
     if "nostr" not in skip:
         rows, nev, nauth, nrank, nun = scan_nostr(k, a.days, a.min_rank)
         L += [f"## 3. Nostr hashtags ({nev} posts, {nauth} authors, {nrank} scored, rank >= {a.min_rank}, known accounts removed; {nun} unscored authors dropped)"]
+        if nauth and not nrank:
+            L.append("⚠️ Trust-score lookup returned nothing, so this section is broken, not empty. Check the Brainstorm relay.")
         for r in rows[:40]:
             L.append(f"- {'rank ' + str(r['rank']) if r['rank'] >= 0 else 'UNSCORED (outside web of trust)'} | {r['posts']} posts, {r['imgs']} with images{' | COPY-PASTE?' if r['dup'] else ''} | "
                      f"https://njump.me/{r['ev']} | {r['sample']}")
