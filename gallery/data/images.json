@@ -2437,5 +2437,21 @@
   "h": 440,
   "manual": true,
   "src": "https://i.ytimg.com/vi/D7r4_D0eTUo/maxresdefault.jpg"
+ },
+ "itnitverse": {
+  "img": "img/itnitverse.webp",
+  "color": "#657f7b",
+  "w": 720,
+  "h": 1058,
+  "manual": true,
+  "src": "https://storage.ko-fi.com/cdn/useruploads/post/5a9bdf8c-bc63-451c-9c74-9dd209646928_da7799e9-8f28-45d4-b15c-f3efe4576e9a.jpeg"
+ },
+ "eduardo-pr-spero": {
+  "img": "img/eduardo-pr-spero.webp",
+  "color": "#a5a3a1",
+  "w": 720,
+  "h": 507,
+  "manual": true,
+  "src": "https://samplesandexamples.wordpress.com/wp-content/uploads/2023/12/21futures.jpg"
  }
 }

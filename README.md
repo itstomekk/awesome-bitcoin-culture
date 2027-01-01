@@ -112,6 +112,7 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   figures, both plein air and in the studio.
 - [Isolabellart](https://isolabellart.it.com/) - Oil painting inspired by light, silence, and place;
   each work is unique and offered exclusively for Bitcoin.
+- [Itnitverse](https://ko-fi.com/itnitverse) - Nitya Kumar's hand-painted Bitcoin symbols, skylines, and holiday scenes.
 - [Jake Allen](https://www.artworkbyja.com/) - Acrylic paintings on canvas and custom-painted
   objects, including a Bitcoin guitar.
 - [Johnny Dollar](https://johnnydollar.art/) - Post-pop surrealism, cypherpunk themes, pseudonymous.
@@ -357,6 +358,8 @@ Artist of the day, hit Random, or use Suggest. There is also a plain-text
   tell the history of money from cowrie shells to Bitcoin; chapter books for ages 9-11.
 - [Bitcoin: A Treasure to HODL](https://lindeymagee.com/) - Children's book by Lindey Magee; read as
   a sponsored live event at Bitcoin for the Arts' Bitcoin Arts Park.
+- [Eduardo Próspero](https://samplesandexamples.wordpress.com/2024/05/23/eye-in-the-sky-part-of-the-21-futures-anthology-out-now-via-konsensus/) - Venezuelan writer of Bitcoin fiction, including "Eye in the Sky" from the
+  *21 Futures* anthology.
 - [Goodnight Bitcoin](https://shamory.com/product/goodnight-bitcoin/) - Board book by Scott and
   Mallory Sibley (SHAmory) in which two monsters, Satoshi and Hal, create Bitcoin; the same authors
   wrote *If You Give a Monster a Bitcoin*.

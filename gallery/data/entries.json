@@ -231,6 +231,17 @@
   "host": "isolabellart.it.com"
  },
  {
+  "id": "itnitverse",
+  "name": "Itnitverse",
+  "url": "https://ko-fi.com/itnitverse",
+  "desc": "Nitya Kumar's hand-painted Bitcoin symbols, skylines, and holiday scenes.",
+  "room": "Visual Art",
+  "roomLabel": "Visual Art",
+  "roomIcon": "🎨",
+  "sub": "Painters",
+  "host": "ko-fi.com"
+ },
+ {
   "id": "jake-allen",
   "name": "Jake Allen",
   "url": "https://www.artworkbyja.com/",
@@ -1450,6 +1461,17 @@
   "roomIcon": "📚",
   "sub": "",
   "host": "lindeymagee.com"
+ },
+ {
+  "id": "eduardo-pr-spero",
+  "name": "Eduardo Próspero",
+  "url": "https://samplesandexamples.wordpress.com/2024/05/23/eye-in-the-sky-part-of-the-21-futures-anthology-out-now-via-konsensus/",
+  "desc": "Venezuelan writer of Bitcoin fiction, including \"Eye in the Sky\" from the 21 Futures anthology.",
+  "room": "Literature",
+  "roomLabel": "Literature",
+  "roomIcon": "📚",
+  "sub": "",
+  "host": "samplesandexamples.wordpress.com"
  },
  {
   "id": "goodnight-bitcoin",
